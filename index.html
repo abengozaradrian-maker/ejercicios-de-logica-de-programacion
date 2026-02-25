@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios de Lógica</title>
+</head>
+<body>
+    <h1>Ejercicios de Lógica de Programacion JavaScript</h1>
+    <button onclick="diceNota()">Dice Nota</button>
+     <button onclick="notaMedia()">Nota Media</button>
+    <script>
+        function diceNota(){
+            let nota=prompt("Dime la nota numérica");
+            let notaNum=Number(nota);
+            if (notaNum<0 || notaNum>10){
+                alert ("Nota errónea");
+                return;
+            }
+            if (notaNum>=0 && notaNum<3) {
+                alert("Muy deficiente");
+
+            }
+            if (notaNum>=3 && notaNum<5){
+                alert("Insuficiente");
+            }
+            if (notaNum>=5 && notaNum<6){
+                alert("Suficiente");
+            }
+            if (notaNum>=6 && notaNum<7){
+                alert("Bien");
+            }
+            if (notaNum>=7 && notaNum<9){
+                alert("Notable");
+            }
+            if (notaNum>=9 && notaNum<10){
+                alert("Sobresaliente");
+            }
+            if (notaNum==10){
+                alert("Matricula de honor");
+            }
+
+        }
+        function notaMedia{
+            let nota1=prompt("Dime tu primera nota")
+            nota1 = Number (nota1);
+            let nota2=prompt("Dime tu segunda nota")
+            nota2 = Number (nota2);
+            let suma=nota1Num+nota2Num;
+            let media = suma/2;
+
+        }
+    </script>
+</body>
+</html>
