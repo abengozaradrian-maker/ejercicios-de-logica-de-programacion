@@ -41,14 +41,22 @@
             }
 
         }
-        function notaMedia{
-            let nota1=prompt("Dime tu primera nota")
-            nota1 = Number (nota1);
-            let nota2=prompt("Dime tu segunda nota")
-            nota2 = Number (nota2);
-            let suma=nota1Num+nota2Num;
-            let media = suma/2;
+     function notaMedia(){
+            let nota1 = Number(prompt("Dime tu primera nota"));
+            let nota2 = Number(prompt("Dime tu segunda nota"));
 
+            if (
+                isNaN(nota1) || isNaN(nota2) ||
+                nota1 < 0 || nota1 > 10 ||
+                nota2 < 0 || nota2 > 10
+            ){
+                alert("Alguna de las notas es incorrecta");
+                return;
+            }
+
+            let media = (nota1 + nota2) / 2;
+
+            alert("La nota media es: " + media.toFixed(2));
         }
     </script>
 </body>
